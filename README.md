@@ -1,1 +1,15 @@
-# print-even-number-1-to-n-using-do-while-loop
+public class Main{
+    public static void main(String[] args){
+
+       int n=10,i=2;
+    
+
+    
+       do {
+          System.out.println(i);
+          i +=2;
+       }while(i<=n);
+        
+    }
+  
+}  
